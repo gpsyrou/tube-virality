@@ -25,6 +25,8 @@ The data is automatically collected using the **YouTube API** and stored in this
 🔗 [Trending Video Metadata](https://github.com/gpsyrou/tube-virality/tree/main/assets/meta/trending)  
 🔗 [Non-Trending (Control Group) Video Metadata](https://github.com/gpsyrou/tube-virality/tree/main/assets/meta/non_trending)  
 
+**Production vs historical data.** The folders above hold the production period, where both cohorts exist: from **2026-10-10** (the first non-trending snapshot) onwards. The collectors write new files there, and the merge scripts, the Hugging Face publish and the analysis notebooks read only from there. Older trending-only files (2025-03-22 to 2026-10-09) are kept for reference in 🔗 [`assets/historical/`](https://github.com/gpsyrou/tube-virality/tree/main/assets/historical) and are not used downstream.  
+
 ### **Data Collection Process**  
 1. **Fetching Trending Videos** (`trending.py`)  
    - Using the YouTube API, trending videos from multiple countries are retrieved.  
@@ -46,7 +48,7 @@ The data is automatically collected using the **YouTube API** and stored in this
      🔗 [Video Statistics](https://github.com/gpsyrou/tube-virality/tree/main/assets/meta/video_stats)  
 
 4. **Publishing to Hugging Face** (`.github/workflows/publish_hf_dataset.yml`)  
-   - When the daily collection finishes, a second workflow rebuilds `trending.parquet` and `non_trending.parquet` from all raw JSON with `merge_trending.py` and `merge_non_trending.py`, then uploads both to a Hugging Face dataset in one commit (`publish_to_hf.py`).  
+   - When the daily collection finishes, a second workflow rebuilds `trending.parquet` and `non_trending.parquet` from the raw JSON in the production folders (`assets/meta/trending`, `assets/meta/non_trending`) with `merge_trending.py` and `merge_non_trending.py`, then uploads both to a Hugging Face dataset in one commit (`publish_to_hf.py`).  
    - It needs a repository secret `HF_TOKEN` (a Hugging Face write token) and a repository variable `HF_DATASET_REPO` (e.g. `<hf-username>/tube-virality`). Without them the workflow skips the upload. Set the optional variable `HF_DATASET_PUBLIC` to `true` to create the dataset as public.  
    - The Parquet files use content-defined chunking, so Hugging Face's Xet storage only stores the rows that changed each day.
 
