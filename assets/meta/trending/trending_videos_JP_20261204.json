@@ -1,4 +1,8 @@
 {
+    "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+    "fetched_at_estimated": true,
+    "region": "JP",
+    "cohort": "trending",
     "kind": "youtube#videoListResponse",
     "etag": "DOud3wQt7hWG2QI1zLyIzM4ESQE",
     "items": [
@@ -58,6 +62,36 @@
                 "likeCount": "9934",
                 "favoriteCount": "0",
                 "commentCount": "439"
+            },
+            "contentDetails": {
+                "duration": "PT4M6S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": false,
+                "regionRestriction": {
+                    "blocked": [
+                        "BY",
+                        "RU"
+                    ]
+                },
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 1,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -111,6 +145,30 @@
                 "likeCount": "5044",
                 "favoriteCount": "0",
                 "commentCount": "199"
+            },
+            "contentDetails": {
+                "duration": "PT31S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 2,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -181,6 +239,30 @@
                 "likeCount": "14949",
                 "favoriteCount": "0",
                 "commentCount": "1244"
+            },
+            "contentDetails": {
+                "duration": "PT2H32M18S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 3,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -258,6 +340,30 @@
                 "likeCount": "37040",
                 "favoriteCount": "0",
                 "commentCount": "2078"
+            },
+            "contentDetails": {
+                "duration": "PT2M49S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 4,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -320,6 +426,30 @@
                 "likeCount": "447798",
                 "favoriteCount": "0",
                 "commentCount": "34328"
+            },
+            "contentDetails": {
+                "duration": "PT3M4S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 5,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -378,6 +508,30 @@
                 "likeCount": "17819",
                 "favoriteCount": "0",
                 "commentCount": "232"
+            },
+            "contentDetails": {
+                "duration": "PT51M40S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": false,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 6,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -436,6 +590,30 @@
                 "likeCount": "57589",
                 "favoriteCount": "0",
                 "commentCount": "1457"
+            },
+            "contentDetails": {
+                "duration": "PT2M52S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 7,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -494,6 +672,30 @@
                 "likeCount": "4090",
                 "favoriteCount": "0",
                 "commentCount": "131"
+            },
+            "contentDetails": {
+                "duration": "PT33S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 8,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -601,6 +803,30 @@
                 "likeCount": "5767",
                 "favoriteCount": "0",
                 "commentCount": "78"
+            },
+            "contentDetails": {
+                "duration": "PT4H18M",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 9,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -697,6 +923,30 @@
                 "likeCount": "4102",
                 "favoriteCount": "0",
                 "commentCount": "400"
+            },
+            "contentDetails": {
+                "duration": "PT1M54S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 10,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -753,6 +1003,30 @@
                 "likeCount": "1548",
                 "favoriteCount": "0",
                 "commentCount": "138"
+            },
+            "contentDetails": {
+                "duration": "PT21S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 11,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -827,6 +1101,30 @@
                 "likeCount": "11214",
                 "favoriteCount": "0",
                 "commentCount": "518"
+            },
+            "contentDetails": {
+                "duration": "PT1H27M7S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 12,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -887,6 +1185,155 @@
                 "likeCount": "536",
                 "favoriteCount": "0",
                 "commentCount": "26"
+            },
+            "contentDetails": {
+                "duration": "PT3M58S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "regionRestriction": {
+                    "allowed": [
+                        "AE",
+                        "AR",
+                        "AS",
+                        "AT",
+                        "AU",
+                        "AW",
+                        "AZ",
+                        "BA",
+                        "BD",
+                        "BE",
+                        "BG",
+                        "BH",
+                        "BM",
+                        "BO",
+                        "BR",
+                        "CA",
+                        "CH",
+                        "CL",
+                        "CO",
+                        "CR",
+                        "CY",
+                        "CZ",
+                        "DE",
+                        "DK",
+                        "DO",
+                        "DZ",
+                        "EC",
+                        "EE",
+                        "EG",
+                        "ES",
+                        "FI",
+                        "FR",
+                        "GB",
+                        "GE",
+                        "GF",
+                        "GH",
+                        "GP",
+                        "GR",
+                        "GT",
+                        "GU",
+                        "HK",
+                        "HN",
+                        "HR",
+                        "HU",
+                        "ID",
+                        "IE",
+                        "IL",
+                        "IN",
+                        "IQ",
+                        "IS",
+                        "IT",
+                        "JM",
+                        "JO",
+                        "JP",
+                        "KE",
+                        "KH",
+                        "KR",
+                        "KW",
+                        "KY",
+                        "KZ",
+                        "LA",
+                        "LB",
+                        "LI",
+                        "LK",
+                        "LT",
+                        "LU",
+                        "LV",
+                        "LY",
+                        "MA",
+                        "MK",
+                        "MP",
+                        "MQ",
+                        "MT",
+                        "MX",
+                        "MY",
+                        "NC",
+                        "NG",
+                        "NI",
+                        "NL",
+                        "NO",
+                        "NP",
+                        "NZ",
+                        "OM",
+                        "PA",
+                        "PE",
+                        "PF",
+                        "PG",
+                        "PH",
+                        "PK",
+                        "PL",
+                        "PR",
+                        "PT",
+                        "PY",
+                        "QA",
+                        "RE",
+                        "RO",
+                        "RS",
+                        "SA",
+                        "SE",
+                        "SG",
+                        "SI",
+                        "SK",
+                        "SN",
+                        "SV",
+                        "TC",
+                        "TH",
+                        "TN",
+                        "TR",
+                        "TW",
+                        "TZ",
+                        "UA",
+                        "UG",
+                        "US",
+                        "UY",
+                        "VE",
+                        "VI",
+                        "VN",
+                        "YE",
+                        "YT",
+                        "ZA",
+                        "ZW"
+                    ]
+                },
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 13,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -943,6 +1390,30 @@
                 "likeCount": "20677",
                 "favoriteCount": "0",
                 "commentCount": "1585"
+            },
+            "contentDetails": {
+                "duration": "PT21S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": false,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 14,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1022,6 +1493,30 @@
                 "likeCount": "1683",
                 "favoriteCount": "0",
                 "commentCount": "153"
+            },
+            "contentDetails": {
+                "duration": "PT1H14M58S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 15,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1112,6 +1607,30 @@
                 "likeCount": "257689",
                 "favoriteCount": "0",
                 "commentCount": "32868"
+            },
+            "contentDetails": {
+                "duration": "PT2M53S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 16,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1182,6 +1701,30 @@
                 "viewCount": "524634",
                 "likeCount": "5092",
                 "favoriteCount": "0"
+            },
+            "contentDetails": {
+                "duration": "PT4H11M29S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 17,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1246,6 +1789,30 @@
                 "likeCount": "21567",
                 "favoriteCount": "0",
                 "commentCount": "1846"
+            },
+            "contentDetails": {
+                "duration": "PT3M48S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 18,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1321,6 +1888,30 @@
                 "likeCount": "3407",
                 "favoriteCount": "0",
                 "commentCount": "13"
+            },
+            "contentDetails": {
+                "duration": "PT4H20M31S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 19,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1379,6 +1970,30 @@
                 "likeCount": "13710",
                 "favoriteCount": "0",
                 "commentCount": "1109"
+            },
+            "contentDetails": {
+                "duration": "PT3M3S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 20,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1446,6 +2061,30 @@
                 "likeCount": "1769",
                 "favoriteCount": "0",
                 "commentCount": "45"
+            },
+            "contentDetails": {
+                "duration": "PT15M36S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 21,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1508,6 +2147,283 @@
                 "likeCount": "340028",
                 "favoriteCount": "0",
                 "commentCount": "30369"
+            },
+            "contentDetails": {
+                "duration": "PT3M18S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "regionRestriction": {
+                    "allowed": [
+                        "AD",
+                        "AE",
+                        "AF",
+                        "AG",
+                        "AI",
+                        "AL",
+                        "AM",
+                        "AO",
+                        "AQ",
+                        "AR",
+                        "AS",
+                        "AT",
+                        "AU",
+                        "AW",
+                        "AX",
+                        "AZ",
+                        "BA",
+                        "BB",
+                        "BD",
+                        "BE",
+                        "BF",
+                        "BG",
+                        "BH",
+                        "BI",
+                        "BJ",
+                        "BL",
+                        "BM",
+                        "BN",
+                        "BO",
+                        "BQ",
+                        "BR",
+                        "BS",
+                        "BT",
+                        "BV",
+                        "BW",
+                        "BY",
+                        "BZ",
+                        "CA",
+                        "CC",
+                        "CD",
+                        "CF",
+                        "CG",
+                        "CH",
+                        "CI",
+                        "CK",
+                        "CL",
+                        "CM",
+                        "CN",
+                        "CO",
+                        "CR",
+                        "CU",
+                        "CV",
+                        "CW",
+                        "CX",
+                        "CY",
+                        "CZ",
+                        "DE",
+                        "DJ",
+                        "DK",
+                        "DM",
+                        "DO",
+                        "DZ",
+                        "EC",
+                        "EE",
+                        "EG",
+                        "EH",
+                        "ER",
+                        "ES",
+                        "ET",
+                        "FI",
+                        "FJ",
+                        "FK",
+                        "FM",
+                        "FO",
+                        "FR",
+                        "GA",
+                        "GB",
+                        "GD",
+                        "GE",
+                        "GF",
+                        "GG",
+                        "GH",
+                        "GI",
+                        "GL",
+                        "GM",
+                        "GN",
+                        "GP",
+                        "GQ",
+                        "GR",
+                        "GS",
+                        "GT",
+                        "GU",
+                        "GW",
+                        "GY",
+                        "HK",
+                        "HM",
+                        "HN",
+                        "HR",
+                        "HT",
+                        "HU",
+                        "ID",
+                        "IE",
+                        "IL",
+                        "IM",
+                        "IN",
+                        "IO",
+                        "IQ",
+                        "IR",
+                        "IS",
+                        "IT",
+                        "JE",
+                        "JM",
+                        "JO",
+                        "JP",
+                        "KE",
+                        "KG",
+                        "KH",
+                        "KI",
+                        "KM",
+                        "KN",
+                        "KP",
+                        "KR",
+                        "KW",
+                        "KY",
+                        "KZ",
+                        "LA",
+                        "LB",
+                        "LC",
+                        "LI",
+                        "LK",
+                        "LR",
+                        "LS",
+                        "LT",
+                        "LU",
+                        "LV",
+                        "LY",
+                        "MA",
+                        "MC",
+                        "MD",
+                        "ME",
+                        "MF",
+                        "MG",
+                        "MH",
+                        "MK",
+                        "ML",
+                        "MM",
+                        "MN",
+                        "MO",
+                        "MP",
+                        "MQ",
+                        "MR",
+                        "MS",
+                        "MT",
+                        "MU",
+                        "MV",
+                        "MW",
+                        "MX",
+                        "MY",
+                        "MZ",
+                        "NA",
+                        "NC",
+                        "NE",
+                        "NF",
+                        "NG",
+                        "NI",
+                        "NL",
+                        "NO",
+                        "NP",
+                        "NR",
+                        "NU",
+                        "NZ",
+                        "OM",
+                        "PA",
+                        "PE",
+                        "PF",
+                        "PG",
+                        "PH",
+                        "PK",
+                        "PL",
+                        "PM",
+                        "PN",
+                        "PR",
+                        "PS",
+                        "PT",
+                        "PW",
+                        "PY",
+                        "QA",
+                        "RE",
+                        "RO",
+                        "RS",
+                        "RU",
+                        "RW",
+                        "SA",
+                        "SB",
+                        "SC",
+                        "SD",
+                        "SE",
+                        "SG",
+                        "SH",
+                        "SI",
+                        "SJ",
+                        "SK",
+                        "SL",
+                        "SM",
+                        "SN",
+                        "SO",
+                        "SR",
+                        "SS",
+                        "ST",
+                        "SV",
+                        "SX",
+                        "SY",
+                        "SZ",
+                        "TC",
+                        "TD",
+                        "TF",
+                        "TG",
+                        "TH",
+                        "TJ",
+                        "TK",
+                        "TL",
+                        "TM",
+                        "TN",
+                        "TO",
+                        "TR",
+                        "TT",
+                        "TV",
+                        "TW",
+                        "TZ",
+                        "UA",
+                        "UG",
+                        "UM",
+                        "US",
+                        "UY",
+                        "UZ",
+                        "VA",
+                        "VC",
+                        "VE",
+                        "VG",
+                        "VI",
+                        "VN",
+                        "VU",
+                        "WF",
+                        "WS",
+                        "YE",
+                        "YT",
+                        "ZA",
+                        "ZM",
+                        "ZW"
+                    ]
+                },
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 22,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1575,6 +2491,30 @@
                 "likeCount": "7422",
                 "favoriteCount": "0",
                 "commentCount": "141"
+            },
+            "contentDetails": {
+                "duration": "PT17M5S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 23,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1664,6 +2604,30 @@
                 "likeCount": "5994",
                 "favoriteCount": "0",
                 "commentCount": "570"
+            },
+            "contentDetails": {
+                "duration": "PT3M7S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 24,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1731,6 +2695,30 @@
                 "likeCount": "1496",
                 "favoriteCount": "0",
                 "commentCount": "1"
+            },
+            "contentDetails": {
+                "duration": "PT7H31M40S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 25,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1797,6 +2785,30 @@
                 "likeCount": "5688",
                 "favoriteCount": "0",
                 "commentCount": "675"
+            },
+            "contentDetails": {
+                "duration": "PT4M5S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": false,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 26,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1855,6 +2867,30 @@
                 "likeCount": "2782",
                 "favoriteCount": "0",
                 "commentCount": "15"
+            },
+            "contentDetails": {
+                "duration": "PT3H16M52S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 27,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1913,6 +2949,30 @@
                 "likeCount": "4470",
                 "favoriteCount": "0",
                 "commentCount": "184"
+            },
+            "contentDetails": {
+                "duration": "PT2M34S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 28,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -1998,6 +3058,30 @@
                 "likeCount": "2772",
                 "favoriteCount": "0",
                 "commentCount": "197"
+            },
+            "contentDetails": {
+                "duration": "PT15M3S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 29,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2056,6 +3140,30 @@
                 "likeCount": "7199",
                 "favoriteCount": "0",
                 "commentCount": "349"
+            },
+            "contentDetails": {
+                "duration": "PT3M47S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 30,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2125,6 +3233,30 @@
                 "likeCount": "1080",
                 "favoriteCount": "0",
                 "commentCount": "126"
+            },
+            "contentDetails": {
+                "duration": "PT28M11S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 31,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2199,6 +3331,30 @@
                 "likeCount": "5347",
                 "favoriteCount": "0",
                 "commentCount": "130"
+            },
+            "contentDetails": {
+                "duration": "PT4M1S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 32,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2278,6 +3434,30 @@
                 "likeCount": "1068",
                 "favoriteCount": "0",
                 "commentCount": "220"
+            },
+            "contentDetails": {
+                "duration": "PT32M55S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 33,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2336,6 +3516,30 @@
                 "likeCount": "1973",
                 "favoriteCount": "0",
                 "commentCount": "112"
+            },
+            "contentDetails": {
+                "duration": "PT2M58S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 34,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2404,6 +3608,30 @@
                 "likeCount": "1072",
                 "favoriteCount": "0",
                 "commentCount": "191"
+            },
+            "contentDetails": {
+                "duration": "PT20M57S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 35,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2499,6 +3727,30 @@
                 "likeCount": "10847",
                 "favoriteCount": "0",
                 "commentCount": "1511"
+            },
+            "contentDetails": {
+                "duration": "PT3M39S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 36,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2557,6 +3809,30 @@
                 "likeCount": "3145",
                 "favoriteCount": "0",
                 "commentCount": "10"
+            },
+            "contentDetails": {
+                "duration": "PT4H21M25S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 37,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2615,6 +3891,30 @@
                 "likeCount": "4201",
                 "favoriteCount": "0",
                 "commentCount": "195"
+            },
+            "contentDetails": {
+                "duration": "PT4M6S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 38,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2676,6 +3976,30 @@
                 "likeCount": "2766",
                 "favoriteCount": "0",
                 "commentCount": "184"
+            },
+            "contentDetails": {
+                "duration": "PT7M34S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 39,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2745,6 +4069,30 @@
                 "likeCount": "5509",
                 "favoriteCount": "0",
                 "commentCount": "230"
+            },
+            "contentDetails": {
+                "duration": "PT4M24S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 40,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2831,6 +4179,30 @@
                 "likeCount": "1820",
                 "favoriteCount": "0",
                 "commentCount": "163"
+            },
+            "contentDetails": {
+                "duration": "PT1H10M53S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 41,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -2907,6 +4279,30 @@
                 "likeCount": "14192",
                 "favoriteCount": "0",
                 "commentCount": "1479"
+            },
+            "contentDetails": {
+                "duration": "PT3M1S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 42,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3008,6 +4404,30 @@
                 "likeCount": "2921",
                 "favoriteCount": "0",
                 "commentCount": "220"
+            },
+            "contentDetails": {
+                "duration": "PT19M24S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 43,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3090,6 +4510,30 @@
                 "likeCount": "13456",
                 "favoriteCount": "0",
                 "commentCount": "1556"
+            },
+            "contentDetails": {
+                "duration": "PT4M34S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 44,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3145,6 +4589,30 @@
                 "likeCount": "1993",
                 "favoriteCount": "0",
                 "commentCount": "85"
+            },
+            "contentDetails": {
+                "duration": "PT1H50M22S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 45,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3203,6 +4671,30 @@
                 "likeCount": "1510",
                 "favoriteCount": "0",
                 "commentCount": "131"
+            },
+            "contentDetails": {
+                "duration": "PT4M11S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 46,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3269,6 +4761,30 @@
                 "likeCount": "1777",
                 "favoriteCount": "0",
                 "commentCount": "133"
+            },
+            "contentDetails": {
+                "duration": "PT56M32S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 47,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3331,6 +4847,30 @@
                 "likeCount": "5011",
                 "favoriteCount": "0",
                 "commentCount": "295"
+            },
+            "contentDetails": {
+                "duration": "PT2M34S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "true",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 48,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3405,6 +4945,30 @@
                 "likeCount": "587",
                 "favoriteCount": "0",
                 "commentCount": "0"
+            },
+            "contentDetails": {
+                "duration": "PT7H15S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": false,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 49,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         },
         {
@@ -3463,6 +5027,283 @@
                 "likeCount": "5913",
                 "favoriteCount": "0",
                 "commentCount": "206"
+            },
+            "contentDetails": {
+                "duration": "PT3M5S",
+                "dimension": "2d",
+                "definition": "hd",
+                "caption": "false",
+                "licensedContent": true,
+                "regionRestriction": {
+                    "allowed": [
+                        "AD",
+                        "AE",
+                        "AF",
+                        "AG",
+                        "AI",
+                        "AL",
+                        "AM",
+                        "AO",
+                        "AQ",
+                        "AR",
+                        "AS",
+                        "AT",
+                        "AU",
+                        "AW",
+                        "AX",
+                        "AZ",
+                        "BA",
+                        "BB",
+                        "BD",
+                        "BE",
+                        "BF",
+                        "BG",
+                        "BH",
+                        "BI",
+                        "BJ",
+                        "BL",
+                        "BM",
+                        "BN",
+                        "BO",
+                        "BQ",
+                        "BR",
+                        "BS",
+                        "BT",
+                        "BV",
+                        "BW",
+                        "BY",
+                        "BZ",
+                        "CA",
+                        "CC",
+                        "CD",
+                        "CF",
+                        "CG",
+                        "CH",
+                        "CI",
+                        "CK",
+                        "CL",
+                        "CM",
+                        "CN",
+                        "CO",
+                        "CR",
+                        "CU",
+                        "CV",
+                        "CW",
+                        "CX",
+                        "CY",
+                        "CZ",
+                        "DE",
+                        "DJ",
+                        "DK",
+                        "DM",
+                        "DO",
+                        "DZ",
+                        "EC",
+                        "EE",
+                        "EG",
+                        "EH",
+                        "ER",
+                        "ES",
+                        "ET",
+                        "FI",
+                        "FJ",
+                        "FK",
+                        "FM",
+                        "FO",
+                        "FR",
+                        "GA",
+                        "GB",
+                        "GD",
+                        "GE",
+                        "GF",
+                        "GG",
+                        "GH",
+                        "GI",
+                        "GL",
+                        "GM",
+                        "GN",
+                        "GP",
+                        "GQ",
+                        "GR",
+                        "GS",
+                        "GT",
+                        "GU",
+                        "GW",
+                        "GY",
+                        "HK",
+                        "HM",
+                        "HN",
+                        "HR",
+                        "HT",
+                        "HU",
+                        "ID",
+                        "IE",
+                        "IL",
+                        "IM",
+                        "IN",
+                        "IO",
+                        "IQ",
+                        "IR",
+                        "IS",
+                        "IT",
+                        "JE",
+                        "JM",
+                        "JO",
+                        "JP",
+                        "KE",
+                        "KG",
+                        "KH",
+                        "KI",
+                        "KM",
+                        "KN",
+                        "KP",
+                        "KR",
+                        "KW",
+                        "KY",
+                        "KZ",
+                        "LA",
+                        "LB",
+                        "LC",
+                        "LI",
+                        "LK",
+                        "LR",
+                        "LS",
+                        "LT",
+                        "LU",
+                        "LV",
+                        "LY",
+                        "MA",
+                        "MC",
+                        "MD",
+                        "ME",
+                        "MF",
+                        "MG",
+                        "MH",
+                        "MK",
+                        "ML",
+                        "MM",
+                        "MN",
+                        "MO",
+                        "MP",
+                        "MQ",
+                        "MR",
+                        "MS",
+                        "MT",
+                        "MU",
+                        "MV",
+                        "MW",
+                        "MX",
+                        "MY",
+                        "MZ",
+                        "NA",
+                        "NC",
+                        "NE",
+                        "NF",
+                        "NG",
+                        "NI",
+                        "NL",
+                        "NO",
+                        "NP",
+                        "NR",
+                        "NU",
+                        "NZ",
+                        "OM",
+                        "PA",
+                        "PE",
+                        "PF",
+                        "PG",
+                        "PH",
+                        "PK",
+                        "PL",
+                        "PM",
+                        "PN",
+                        "PR",
+                        "PS",
+                        "PT",
+                        "PW",
+                        "PY",
+                        "QA",
+                        "RE",
+                        "RO",
+                        "RS",
+                        "RU",
+                        "RW",
+                        "SA",
+                        "SB",
+                        "SC",
+                        "SD",
+                        "SE",
+                        "SG",
+                        "SH",
+                        "SI",
+                        "SJ",
+                        "SK",
+                        "SL",
+                        "SM",
+                        "SN",
+                        "SO",
+                        "SR",
+                        "SS",
+                        "ST",
+                        "SV",
+                        "SX",
+                        "SY",
+                        "SZ",
+                        "TC",
+                        "TD",
+                        "TF",
+                        "TG",
+                        "TH",
+                        "TJ",
+                        "TK",
+                        "TL",
+                        "TM",
+                        "TN",
+                        "TO",
+                        "TR",
+                        "TT",
+                        "TV",
+                        "TW",
+                        "TZ",
+                        "UA",
+                        "UG",
+                        "UM",
+                        "US",
+                        "UY",
+                        "UZ",
+                        "VA",
+                        "VC",
+                        "VE",
+                        "VG",
+                        "VI",
+                        "VN",
+                        "VU",
+                        "WF",
+                        "WS",
+                        "YE",
+                        "YT",
+                        "ZA",
+                        "ZM",
+                        "ZW"
+                    ]
+                },
+                "contentRating": {},
+                "projection": "rectangular"
+            },
+            "status": {
+                "uploadStatus": "processed",
+                "privacyStatus": "public",
+                "license": "youtube",
+                "embeddable": true,
+                "publicStatsViewable": true,
+                "madeForKids": false
+            },
+            "_meta": {
+                "cohort": "trending",
+                "rank": 50,
+                "region": "JP",
+                "fetched_at": "2026-12-04T19:34:57.377933+00:00",
+                "details_fetched_at": "2026-12-05T19:11:52.963217+00:00"
             }
         }
     ],
