@@ -7,8 +7,10 @@ for one country on one day, saved by ``src/collection/trending.py`` as
 Output: one row per (video, country, snapshot), with the country and snapshot
 date taken from the filename (or from ``region`` / ``fetched_at`` in the
 payload when present). Rows are streamed to disk in batches, so the full
-dataset never has to fit in memory. Columns match the first columns of
-merge_non_trending.py, so the two outputs can be stacked.
+dataset never has to fit in memory. Columns are the same as
+merge_non_trending.py (``merge_common.SCHEMA``), so the two outputs can be
+stacked. Files saved before the collector stored contentDetails, status and
+the fetch time get those from ``src/collection/backfill_trending.py``.
 
 Usage (from the repo root):
     python src/processing/merge_trending.py --output db/ods/trending_merged.parquet
@@ -23,10 +25,8 @@ import sys
 from typing import Iterator
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from merge_common import (BASE_SCHEMA, REPO_ROOT, base_row, load_config, main,  # noqa: E402
-                          read_raw_file, unique_items)
-
-SCHEMA = BASE_SCHEMA + [("source_file", "string")]
+from merge_common import (REPO_ROOT, SCHEMA, base_row, extra_row, load_config,  # noqa: E402
+                          main, read_raw_file, unique_items)
 
 
 def parse_file(path: str) -> Iterator[dict]:
@@ -35,7 +35,7 @@ def parse_file(path: str) -> Iterator[dict]:
     for position, item in unique_items(payload):
         rank = item.get("_meta", {}).get("rank", position)
         row = base_row(item, "trending", country, fetched_at, rank)
-        row["source_file"] = os.path.basename(path)
+        row.update(extra_row(item, payload, fetched_at, path))
         yield row
 
 

@@ -44,7 +44,7 @@ by [gpsyrou/tube-virality](https://github.com/gpsyrou/tube-virality).
 
 - `trending`: the "most popular" chart for each country, one row per (video, country, snapshot).
 - `non_trending`: a control group of recently published videos that were not trending on the
-  sampling day, with the same leading columns plus content details and sampling-window info.
+  sampling day. Both configs have the same columns, so they can be stacked.
 
 Both files are rebuilt from the raw JSON and replaced every day after collection finishes.
 

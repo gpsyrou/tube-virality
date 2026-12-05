@@ -3,7 +3,8 @@
 Used by merge_trending.py (viral set) and merge_non_trending.py (control set).
 Both raw formats are YouTube ``videos.list`` responses saved one file per
 country per day as ``<prefix>_<CC>_<YYYYMMDD>.json``, so the filename parsing,
-the common video columns, the batching and the output writers live here.
+the video columns, the batching and the output writers live here. Both
+pipelines write the same SCHEMA, so their outputs can be stacked directly.
 """
 
 import argparse
@@ -53,6 +54,32 @@ BASE_SCHEMA: Schema = [
 ]
 
 
+# contentDetails, status and collection metadata. Same columns for both cohorts; a value
+# is null when the raw item does not have it (e.g. sampling window for trending videos).
+EXTRA_SCHEMA: Schema = [
+    ("duration_seconds", "int"),
+    ("definition", "string"),       # hd / sd
+    ("caption", "bool"),
+    ("licensed_content", "bool"),
+    ("privacy_status", "string"),
+    ("made_for_kids", "bool"),
+    ("embeddable", "bool"),
+    ("public_stats_viewable", "bool"),
+    ("fetched_at_estimated", "bool"),     # true when fetched_at was not recorded at collection time
+    ("details_fetched_at", "timestamp"),  # when contentDetails/status were fetched (later if backfilled)
+    ("sampling_window_start", "timestamp"),  # non-trending only
+    ("sampling_window_end", "timestamp"),    # non-trending only
+    ("source_file", "string"),
+]
+
+SCHEMA: Schema = BASE_SCHEMA + EXTRA_SCHEMA
+
+# ISO 8601 durations as YouTube returns them, e.g. PT1M58S, PT2H3M, P1DT4H
+DURATION_RE = re.compile(
+    r"^P(?:(?P<d>\d+)D)?(?:T(?:(?P<h>\d+)H)?(?:(?P<m>\d+)M)?(?:(?P<s>\d+)S)?)?$"
+)
+
+
 # ---------- helpers ----------
 def load_config() -> dict:
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
@@ -64,6 +91,20 @@ def to_int(value) -> Optional[int]:
         return int(value)
     except (TypeError, ValueError):
         return None
+
+
+def to_bool(value) -> Optional[bool]:
+    if isinstance(value, bool) or value is None:
+        return value
+    return str(value).lower() == "true"  # caption is the string "true"/"false"
+
+
+def duration_seconds(value: Optional[str]) -> Optional[int]:
+    m = DURATION_RE.match(value or "")
+    if not m:
+        return None
+    d, h, mi, s = (int(m[g] or 0) for g in ("d", "h", "m", "s"))
+    return ((d * 24 + h) * 60 + mi) * 60 + s
 
 
 def to_ts(value: Optional[str]) -> Optional[datetime]:
@@ -127,6 +168,30 @@ def base_row(item: dict, cohort: str, country: str, fetched_at: datetime,
         "like_count": to_int(stats.get("likeCount")),
         "comment_count": to_int(stats.get("commentCount")),
         "thumbnail_url": (thumbs.get("high") or thumbs.get("default") or {}).get("url"),
+    }
+
+
+def extra_row(item: dict, payload: dict, fetched_at: datetime, path: str) -> dict:
+    """The EXTRA_SCHEMA columns for one video item."""
+    details = item.get("contentDetails", {})
+    status = item.get("status", {})
+    meta = item.get("_meta", {})
+    has_details = bool(details or status)
+    details_fetched_at = to_ts(meta.get("details_fetched_at")) or (fetched_at if has_details else None)
+    return {
+        "duration_seconds": duration_seconds(details.get("duration")),
+        "definition": details.get("definition"),
+        "caption": to_bool(details.get("caption")),
+        "licensed_content": to_bool(details.get("licensedContent")),
+        "privacy_status": status.get("privacyStatus"),
+        "made_for_kids": to_bool(status.get("madeForKids")),
+        "embeddable": to_bool(status.get("embeddable")),
+        "public_stats_viewable": to_bool(status.get("publicStatsViewable")),
+        "fetched_at_estimated": bool(payload.get("fetched_at_estimated")) or not payload.get("fetched_at"),
+        "details_fetched_at": details_fetched_at,
+        "sampling_window_start": to_ts(meta.get("window_start")),
+        "sampling_window_end": to_ts(meta.get("window_end")),
+        "source_file": os.path.basename(path),
     }
 
 
