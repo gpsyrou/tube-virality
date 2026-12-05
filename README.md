@@ -45,7 +45,12 @@ The data is automatically collected using the **YouTube API** and stored in this
    - The per-video statistics update (`video_stats.py`) is currently disabled in the workflow.  
      🔗 [Video Statistics](https://github.com/gpsyrou/tube-virality/tree/main/assets/meta/video_stats)  
 
-4. **API Quota**  
+4. **Publishing to Hugging Face** (`.github/workflows/publish_hf_dataset.yml`)  
+   - When the daily collection finishes, a second workflow rebuilds `trending.parquet` and `non_trending.parquet` from all raw JSON with `merge_trending.py` and `merge_non_trending.py`, then uploads both to a Hugging Face dataset in one commit (`publish_to_hf.py`).  
+   - It needs a repository secret `HF_TOKEN` (a Hugging Face write token) and a repository variable `HF_DATASET_REPO` (e.g. `<hf-username>/tube-virality`). Without them the workflow skips the upload. Set the optional variable `HF_DATASET_PUBLIC` to `true` to create the dataset as public.  
+   - The Parquet files use content-defined chunking, so Hugging Face's Xet storage only stores the rows that changed each day.
+
+5. **API Quota**  
    - The YouTube Data API allows 10,000 units per day per project. With 30 countries, the daily run uses roughly 6,100 units, almost all of it from `search.list` (100 units per call) in the non-trending sampler.  
    - The remaining quota is reserved for future re-polling of video statistics.
 

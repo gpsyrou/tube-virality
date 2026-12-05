@@ -1,0 +1,84 @@
+name: Publish merged data to Hugging Face
+
+# Runs after the daily collection workflow finishes (or by hand), rebuilds the two merged
+# Parquet files from the raw JSON on main, and uploads them to a Hugging Face dataset.
+#
+# Setup (once):
+#   - Repository secret   HF_TOKEN            a Hugging Face token with write access
+#   - Repository variable HF_DATASET_REPO     e.g. <hf-username>/tube-virality
+#   - Optional variable   HF_DATASET_PUBLIC   "true" to create the dataset as public
+#                                             (only used if the dataset does not exist yet)
+
+on:
+  workflow_run:
+    workflows: ["Daily YouTube Data Pipeline"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-hf-dataset
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # The collection workflow can end as "failure" after still committing partial data,
+    # so publish on success and failure, but not when it was cancelled or skipped.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success' ||
+      github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      OUT_DIR: /tmp/hf
+
+    steps:
+      - name: Check configuration
+        id: config
+        run: |
+          if [ -z "$HF_TOKEN" ] || [ -z "$HF_DATASET_REPO" ]; then
+            echo "::notice::HF_TOKEN secret or HF_DATASET_REPO variable is not set, skipping the Hugging Face upload."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository (latest main, including today's data)
+        if: steps.config.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Python
+        if: steps.config.outputs.ready == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+          cache-dependency-path: src/processing/requirements.txt
+
+      - name: Install dependencies
+        if: steps.config.outputs.ready == 'true'
+        run: pip install -r src/processing/requirements.txt
+
+      - name: Merge trending data
+        if: steps.config.outputs.ready == 'true'
+        run: python src/processing/merge_trending.py --output "$OUT_DIR/trending.parquet"
+
+      - name: Merge non-trending data
+        if: steps.config.outputs.ready == 'true'
+        run: python src/processing/merge_non_trending.py --output "$OUT_DIR/non_trending.parquet"
+
+      - name: Upload to Hugging Face
+        if: steps.config.outputs.ready == 'true'
+        run: |
+          python src/processing/publish_to_hf.py \
+            --trending "$OUT_DIR/trending.parquet" \
+            --non-trending "$OUT_DIR/non_trending.parquet" \
+            ${{ vars.HF_DATASET_PUBLIC == 'true' && '--public' || '' }}
