@@ -190,7 +190,10 @@ class ParquetSink:
         }
         self.pa = pa
         self.schema = pa.schema([(n, types[t]) for n, t in schema])
-        self.writer = pq.ParquetWriter(path, self.schema, compression="zstd")
+        # Content-defined chunking (pyarrow >= 21) keeps unchanged rows byte-identical between
+        # daily rebuilds, so Hugging Face's Xet storage only stores and uploads the new data.
+        self.writer = pq.ParquetWriter(path, self.schema, compression="zstd",
+                                       use_content_defined_chunking=True, write_page_index=True)
 
     def write(self, batch: List[dict]) -> None:
         self.writer.write_table(self.pa.Table.from_pylist(batch, schema=self.schema))

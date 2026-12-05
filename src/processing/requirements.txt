@@ -1,0 +1,4 @@
+# Dependencies for the merge pipelines and the Hugging Face publish step.
+# Kept apart from src/requirements.txt so the collection job's pins stay untouched.
+pyarrow>=21.0
+huggingface_hub>=1.0
