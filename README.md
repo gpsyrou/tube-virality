@@ -78,8 +78,9 @@ graph TD;
 
 ### 1. Fetching trending videos ([`src/collection/trending.py`](src/collection/trending.py))
 
-- For every country in `TRENDING_COUNTRY_CODES` (`config.json`, 30 countries), calls `videos.list(chart="mostPopular", maxResults=50)` with the `snippet` and `statistics` parts.
-- Saves one JSON file per country per day, e.g. `assets/meta/trending/trending_videos_AR_20261010.json`.
+- For every country in `TRENDING_COUNTRY_CODES` (`config.json`, 30 countries), calls `videos.list(chart="mostPopular", maxResults=50)` with the `snippet`, `statistics`, `contentDetails` and `status` parts, the same parts the non-trending sampler uses.
+- Saves one JSON file per country per day, e.g. `assets/meta/trending/trending_videos_AR_20261010.json`, with a top-level `fetched_at`, `region` and `cohort`, and a `_meta` block per item holding its chart rank.
+- Files saved before December 2026 only had `snippet` and `statistics` and no fetch time. [`backfill_trending.py`](src/collection/backfill_trending.py) adds `contentDetails` and `status` to them (re-fetched later, so marked with `_meta.details_fetched_at`; view, like and comment counts are left as they were on the trending day) and an estimated fetch time taken from the same day's non-trending run, which starts seconds after the trending one (`fetched_at_estimated: true`).
 
 ### 2. Sampling non-trending videos ([`src/collection/non_trending.py`](src/collection/non_trending.py))
 
@@ -118,22 +119,19 @@ graph TD;
 | [`assets/meta/non_trending/`](assets/meta/non_trending) | Raw sampled control videos with `_meta` and a `sampling` summary | 2026-10-10 onwards |
 | [`assets/historical/trending/`](assets/historical) | Archived trending-only files, **not used downstream** | 2025-03-22 to 2026-10-09 |
 
-The raw JSON is kept unchanged, because YouTube does not serve past charts and the data cannot be collected again.
+The raw JSON is never overwritten, only added to (the one-off trending backfill adds fields but keeps every original value), because YouTube does not serve past charts and the data cannot be collected again.
 
 ### Merged layer (Parquet, published to Hugging Face)
 
-Both tables have **one row per (video, country, snapshot date)** and share the same first 21 columns, so they can be stacked into one dataset:
+Both tables have **one row per (video, country, snapshot date)** and the same 34 columns, so they can be stacked into one dataset:
 
 | Group | Columns |
 |---|---|
 | Cohort & snapshot | `cohort` (`trending` / `non_trending`), `snapshot_date`, `fetched_at`, `country_code`, `trending_rank` (null for non-trending) |
 | Video | `video_id`, `published_at`, `age_hours`, `channel_id`, `channel_title`, `title`, `description`, `tags` (JSON list), `category_id`, `default_language`, `default_audio_language`, `live_broadcast_content`, `thumbnail_url` |
 | Engagement | `view_count`, `like_count` (null when likes are hidden), `comment_count` (null when comments are disabled) |
-
-Extra columns:
-
-- **Trending:** `source_file`.
-- **Non-trending:** `duration_seconds`, `definition`, `caption`, `licensed_content`, `privacy_status`, `made_for_kids`, `embeddable`, `public_stats_viewable`, `sampling_window_start`, `sampling_window_end`, `source_file`.
+| Content & status | `duration_seconds`, `definition`, `caption`, `licensed_content`, `privacy_status`, `made_for_kids`, `embeddable`, `public_stats_viewable` |
+| Collection | `fetched_at_estimated` (true for trending files saved before the fetch time was recorded), `details_fetched_at` (when content & status were fetched; later than `fetched_at` for backfilled trending rows), `sampling_window_start`, `sampling_window_end` (null for trending), `source_file` |
 
 Counts are nullable integers, because hidden likes or disabled comments are missing values, not zeros.
 
